@@ -3,6 +3,98 @@ Build type: Monthly
 Device: RedMagic 9 Pro
 Device maintainer: Runds
 
+===== 2026-12-02 =====
+
+• 同步上游更新
+• 修复状态栏手电筒开关和调节的崩溃问题
+• 补全了上游尚未开发完成的 Key Action 功能 (实验性)
+• 环形启动小窗菜单增加震动反馈
+• 增加长按锁屏界面弹出自定义锁屏的手势开关
+• 桌面增加支持横屏显示以及和竖屏的配置文件分离
+• 修复横屏桌面网格与 dock 栏对齐
+• 修复横屏图标动画
+• 增加横屏专属网格数设置
+• 增加横屏时自动切换到平板模式的功能
+• 修复从平板模式切回正常竖屏时通知图标异常变大的问题
+• 修复桌面横屏网格对齐 dock 栏
+• 修复平板模式下的指纹解锁失效和图标偏移问题
+• 移植 AxionOS 的 PC 模式，在 Rising 自定义设置里开启
+• PC 模式接入 Freefrom 窗口，并优化多窗口表现
+• 优化/增加窗口动画
+修复 PC 模式原本就有的问题和与 Rising 适配产生的问题：
+• 修复快捷面板底部高度不统一
+• 修复 WiFi 蓝牙电池等图标大小各异
+• 修复受自动旋转屏幕导致的不停切换方向问题
+• 在 PC 模式内屏蔽导航栏手势，避免误触回到普通桌面
+• 修复窗口化无法唤出输入法，输入法唤出时暂时隐藏任务栏
+• 修复窗口焦点
+• 修复窗口不能自由拖动成横屏窗口
+• 修复偶尔会漏出普通桌面网格图标的 bug
+• 修复启动 PC 模式前已打开的后台应用默认是全屏的问题，现在修复为默认是最小化，点开则是正常窗口
+• 修复右下角操作栏返回键、主页键无效
+• (未修复) 返回键退出窗口没有接入关闭动画路径而导致的每次返回关闭窗口都销毁重建主屏幕 (实际表现是：主页壁纸闪一下又恢复)
+额外增加的功能：
+• 长按桌面增加 PC 设置：
+• 增加可设置应用是否默认以窗口化打开功能
+• 增加任务栏隐藏超时自定义功能
+• 增加切换普通全屏变成窗口全屏功能
+• 让 PC 模式内的应用图标也适应 Launcher3 的自定义图标包
+• 增加退出 PC 模式自动销毁所有窗口的机制
+• 增加窗口最小化和重载按钮
+• 扩展任务栏图标数量
+内核:
+• BakaSU 更新到 main-35293
+• 同步最新 Susfs 代码
+红魔相关：
+• 增加肩键震动反馈
+• 增加高级外设映射功能 (键映射、FPS 模式、组合键、宏等功能) ，支持标准 HID 键鼠、Xbox 协议手柄，放行相应规则，保持 SELinux 严格模式，UI 自适应系统暗亮色主题，动态取色
+• 修复开关映射和编辑器快捷键导致的整个映射服务中断的问题
+
+• Sync upstream updates
+• Fixed the crash issue with the flashlight toggle and adjustment in the status bar
+• Completed the upstream Key Action feature that was not yet fully developed (experimental)
+• Added vibration feedback to the circular recent apps menu
+• Added a gesture toggle for long-pressing the lock screen interface to bring up the custom lock screen
+• Added support for landscape display on the home screen and separated landscape and portrait configuration files
+• Fixed the alignment between the home screen grid and the dock bar in landscape mode
+• Fixed icon animations in landscape mode
+• Added a dedicated grid count setting for landscape mode
+• Added automatic switching to tablet mode when in landscape orientation
+• Fixed the issue where notification icons abnormally enlarge when switching back from tablet mode to normal portrait mode
+• Fixed the alignment between the home screen grid and the dock bar in landscape mode
+• Fixed fingerprint unlock failure and icon offset issues in tablet mode
+• Ported AxionOS's PC mode, enable it in Rising custom settings
+• Integrated Freeform windows into PC mode and optimized multi-window behavior
+• Optimized/added window animations
+Fixed pre-existing issues in PC mode and issues arising from Rising adaptation:
+• Fixed inconsistent height at the bottom of the quick panel
+• Fixed varying icon sizes for WiFi, Bluetooth, battery, etc.
+• Fixed the issue of constant orientation switching caused by auto-rotate screen
+• Blocked navigation bar gestures in PC mode to prevent accidental touches that return to the normal home screen
+• Fixed the inability to bring up the input method in windowed mode; the taskbar is temporarily hidden when the input method is invoked
+• Fixed window focus
+• Fixed the inability to freely drag windows into landscape windows
+• Fixed the occasional bug where normal home screen grid icons leak through
+• Fixed the issue where background apps already open before launching PC mode defaulted to fullscreen; now they default to minimized, and open as normal windows when tapped
+• Fixed the back and home keys in the bottom-right action bar being ineffective
+• (Unfixed) The back key exiting a window does not connect to the close animation path, causing the home screen to be destroyed and recreated every time a window is closed via back (actual behavior: the home wallpaper flashes and then restores)
+Additional features:
+• Long-press the home screen to access PC settings:
+• Added the ability to set whether apps open in windowed mode by default
+• Added customizable taskbar hide timeout
+• Added the ability to switch from normal fullscreen to windowed fullscreen
+• Made app icons in PC mode adapt to Launcher3's custom icon packs
+• Added a mechanism to automatically destroy all windows when exiting PC mode
+• Added window minimize and reload buttons
+• Expanded the number of taskbar icons
+Kernel:
+• Updated BakaSU to main-35293
+• Synced the latest Susfs code
+Red Magic-related:
+• Added shoulder button vibration feedback
+• Added advanced peripheral mapping features (key mapping, FPS mode, combo keys, macros, etc.), supporting standard HID keyboards/mice and Xbox protocol controllers, with corresponding rules allowed while keeping SELinux in enforcing mode, UI adapts to system dark/light theme with dynamic color extraction
+• Fixed the issue where toggling mapping and editor shortcuts caused the entire mapping service to crash
+
 ===== 2026-11-17 =====
 
 • 补全 Knock lock 锁屏部件在锁屏界面的汉化
