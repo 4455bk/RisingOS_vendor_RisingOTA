@@ -3,6 +3,16 @@ Build type: Monthly
 Device: RedMagic 9 Pro
 Device maintainer: Runds
 
+===== 2026-12-02 (2)=====
+
+• 修复返回键退出窗口没有接入关闭动画路径而导致的每次返回关闭窗口都销毁重建主屏幕 (实际表现是：主页壁纸闪一下又恢复)
+• 补充状态栏无通知的提示的汉化
+• 补充 Key Action 的汉化
+
+• Fixed the issue where the back key exiting a window was not connected to the close animation path, causing the home screen to be destroyed and recreated every time a window was closed via back (actual behavior: the home wallpaper flashes and then restores)
+• Added Chinese localization for the "no notifications" hint in the status bar
+• Added Chinese localization for Key Action
+
 ===== 2026-12-02 =====
 
 • 同步上游更新
